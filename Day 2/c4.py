@@ -1,24 +1,27 @@
-#menu driven program decimal to binary,decimal to octal,decimal to hexa,exit
+while True:
 
-print("1. decimal to binary")
-print("2. decimal to octal")
-print("3. decimal to hexa")
-print("4. exit")
+    print("\n----- MENU -----")
+    print("1. Decimal to Binary")
+    print("2. Decimal to Octal")
+    print("3. Decimal to Hexadecimal")
+    print("4. Exit")
 
-choice = int(input("Enter your choice:"))
+    choice = int(input("Enter your choice: "))
 
-while(choice != 4):
     if choice == 1:
-        print("you have choose decimal to binary")
-        break
+        num = int(input("Enter decimal number: "))
+        print("Binary value is:", bin(num)[2:])
+
     elif choice == 2:
-        print("you have choose decimal to octal")
-        break
+        num = int(input("Enter decimal number: "))
+        print("Octal value is:", oct(num)[2:])
     elif choice == 3:
-        print("you have choose decimal to hexa")
+        num = int(input("Enter decimal number: "))
+        print("Hexadecimal value is:", hex(num)[2:])
+
+    elif choice == 4:
+        print("Program exited")
         break
+
     else:
         print("Invalid choice")
-
-
-    
